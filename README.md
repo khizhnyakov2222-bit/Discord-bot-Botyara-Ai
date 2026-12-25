@@ -26,10 +26,6 @@
 | Память и профили участников. | Memory and participant profiles. |
 | Настройки моделей, голосов и приложения. | Model, voice, and application settings. |
 
-## 🖥️ Скриншоты / Screenshots
-
-
-
 ## 🚀 Установка / Installation
 
 1. Откройте раздел **Releases** этого репозитория.
