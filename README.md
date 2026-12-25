@@ -28,13 +28,7 @@
 
 ## 🖥️ Скриншоты / Screenshots
 
-Интерактивная карусель скриншотов находится на сайте проекта (GitHub Pages). Она автоматически загружает все изображения из папки `assets/screenshots/` — просто добавляйте туда PNG, JPG, WEBP или GIF и отправляйте изменения в репозиторий.
 
-Чтобы опубликовать сайт: откройте **Settings → Pages**, в разделе **Build and deployment** выберите **Deploy from a branch**, ветку `main` (или вашу основную ветку) и папку `/docs`, затем нажмите **Save**. GitHub покажет адрес опубликованного сайта в этом же разделе. Подробности — в [`docs/index.html`](docs/index.html).
-
-The interactive screenshot carousel is hosted on GitHub Pages. It automatically loads images from `assets/screenshots/`. Just add PNG, JPG, WEBP or GIF files to that folder and push them to the repository.
-
-To publish it, open **Settings → Pages**, choose **Deploy from a branch**, select your main branch and the `/docs` folder, then click **Save**. GitHub will show the published site URL in the same section.
 
 ## 🚀 Установка / Installation
 
