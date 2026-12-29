@@ -85,17 +85,3 @@ Suggestions and pull requests are welcome. For major changes, open an issue firs
 Опубликованные сборки и история изменений доступны во вкладке **Releases**.  
 Published builds and release notes are available in the **Releases** tab.
 
-## 🌐 Соцсети / Follow the project
-
-- **Twitch:** [twitch.tv/devyatsot1](https://www.twitch.tv/devyatsot1) — стримы и разработка в прямом эфире.
-- **Telegram:** [t.me/devyatsot111](https://t.me/devyatsot111) — новости и обновления проекта.
-
-Follow along, watch development streams, and support Botyara AI by subscribing.
-
----
-
-<div align="center">
-
-**Botyara AI — built with curiosity, patience, and a lot of learning.**
-
-</div>
